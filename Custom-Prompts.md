@@ -6,7 +6,14 @@ Just by way of example, here are a few things you may do with custom prompts:
 - extract data in such a way that you can easily paste it into a speadsheet application
 
 ## Managing Custom Prompts with the Options Page
-Custom prompts can be managed from the extension's options page. From here you can
+Custom prompts can be managed from the extension's options page. 
+You can open the Options page by clicking the Jigsaw Icon, and then finding the entry for the Image-to-Text Contextmenu plugin. From there, choose "More Options", and then "Options":
+
+<img width="326" height="495" alt="image" src="https://github.com/user-attachments/assets/7d7fb4e8-063d-4c41-91e0-e283ebca1d96" />
+
+This will open the Options page:
+
+From here you can
 - Create custom prompts from scratch
 - Maintain your existing collection of prompts
 - Browse the online Prompt Library, and add them to your collection
