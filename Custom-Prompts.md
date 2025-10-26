@@ -5,6 +5,7 @@ Just by way of example, here are a few things you may do with custom prompts:
 - suggest keywords or hashtags to characterize the image
 - extract data in such a way that you can easily paste it into a speadsheet application
 
+## Online Prompt Library
 To jumpstart your custom prompt collection, you can also browse the online prompt library. This is collection of prompts that are maintained and distributed from the Image-to-Text Contextmenu github project. 
 
 Custom prompts can be managed from the extension's options page. From here you can
