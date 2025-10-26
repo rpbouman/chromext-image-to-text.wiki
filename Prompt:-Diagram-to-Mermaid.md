@@ -1,3 +1,3 @@
 The [Diagram to Mermaid prompt](https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts/Diagram%20to%20Mermaid) is designed to analyse images that represent technical diagrams (like flowcharts, entity-relationship diagrams, etc.) and represent them as [Mermaid](https://mermaid.js.org/) notation. 
 
-Mermaid notation is a semi-structured text format that lets you define diagram and charts. The Mermaid output can be rendered and edited by a mermaid editor (the [official editor](https://mermaid.live/edit) is excellent!)
+Mermaid notation is a semi-structured text format that lets you define diagram and charts. The Mermaid output can be rendered and edited by a mermaid editor (the [official editor](https://mermaid.live/edit) is excellent!). Mermaid notation is also [supported by github](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-mermaid-diagrams).
