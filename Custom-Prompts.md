@@ -13,13 +13,51 @@ You can open the Options page by clicking the Jigsaw Icon, and then finding the 
 
 This will open the Options page:
 
-From here you can
-- Create custom prompts from scratch
-- Maintain your existing collection of prompts
-- Browse the online Prompt Library, and add them to your collection
+<img width="844" height="436" alt="image" src="https://github.com/user-attachments/assets/bd2feb15-aefd-455a-9a2c-4d241f8fb760" />
+
+Left of the options page is the sidebar with two tabs:
+- Custom Prompts: this gives you access to your personal prompts collection.
+- Prompt Library: this lists all prompts available in the online library.
+
+### Adding a new Prompt
+Activate the Custom Prompts tab in the sidebar of the options page.
+In the toolbar at the top of the page, there's an Add New button. Click it.
+
+After clicking the Add New Button, the new prompt appears in the sidebar.
+In addition, a form appears to the right of the sidebar where you can define the new prompt:
+
+<img width="844" height="436" alt="image" src="https://github.com/user-attachments/assets/8fbb85e8-e993-46cd-aa81-d00095222643" />
+
+### Defining the prompt 
+Defining the prompt requires you to fill out the form. 
+
+#### The name
+Fill out the name field. The name field is mandatory and cannot be empty.
+
+The name you enter lets you identify your prompt within the collection. 
+The name will also be used as label for the context menu to invoke the prompt on a webpage image.
+For this reason you should give your prompt a unique name (although this is not enforced).
+
+#### The prompt text
+Below the name field is a textarea where you can fill out the actual prompt. 
+This text will passed to the model along with the image when activating the context menu item for your custom prompt.
+ 
+The prompt text should be a plain English language text on how to analyse the image, as well as how to generate a response.
+If you need some help on writing the prompt text, check out the [Prompting Guide 101](https://workspace.google.com/resources/ai/writing-effective-prompts/).
+
+#### The response constraint
+The response constraint textarea can be used if you want the response to be a JSON document.
+The JSON schema will in that case be used as a strict description of the structure of the response.
+
+The form will validate if the entered text is valid JSON, but it will not check if it is a valid JSON Schema.
+
+You can use the Generate JSON Schema button to draft a JSON schema. 
+When using the Generate JSON Schema functionality, the prompt text will be used as instructions for generating the JSON Schema.
+You can always manually tweak the JSON Schema, as well as the prompt text afterwards.
 
 ## Online Prompt Library
-To jumpstart your custom prompt collection, you can also browse the online prompt library. This is collection of prompts that are maintained and distributed from the Image-to-Text Contextmenu github project. 
+To jumpstart your custom prompt collection, you can also browse the online prompt library. This is 
+collection of prompts that are maintained and distributed from the Image-to-Text Contextmenu github project. 
 
 Physically, the prompt library is located in the [prompts subdirectory](https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts) of repository root. But most users will find it easier to browse then from the Prompt Library tab in the extension's Options page.
 
