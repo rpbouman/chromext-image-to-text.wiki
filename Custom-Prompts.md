@@ -22,3 +22,8 @@ From here you can
 To jumpstart your custom prompt collection, you can also browse the online prompt library. This is collection of prompts that are maintained and distributed from the Image-to-Text Contextmenu github project. 
 
 Physically, the prompt library is located in the [prompts subdirectory](https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts) of repository root. But most users will find it easier to browse then from the Prompt Library tab in the extension's Options page.
+
+### Contributing to the Online Prompt Library
+If you developed a custom prompt and you'd like to share it, then feel free to [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) to this repository.
+
+Your prompt should be a file called prompt.js which should be in its own subdirectory below [prompts](https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts). For reference, checkout the [Extract only Text](https://github.com/rpbouman/chromext-image-to-text/blob/dev/prompts/Extract%20only%20Text/prompt.json) prompt.
