@@ -1,0 +1,4 @@
+Name: "Diagram to Mermaid"
+JSON: [https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts/Diagram to Mermaid](https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts/Diagram%20to%20Mermaid)
+
+The Diagram to Mermaid prompt is designed to analyse images that represent technical diagrams (like flowcharts, entity-relationship diagrams, etc.) and represent them as [Mermaid](https://mermaid.js.org/) notation. Mermaid notation is a semi-structured text format that lets you define diagram and charts. The Mermaid output can be rendered and edited by a mermaid editor (the [offical editor](https://mermaid.live/edit) is excellent!)
