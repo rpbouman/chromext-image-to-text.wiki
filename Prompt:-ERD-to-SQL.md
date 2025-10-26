@@ -1,0 +1,3 @@
+The [ERD to SQL prompt](https://github.com/rpbouman/chromext-image-to-text/blob/dev/prompts/ERD%20to%20SQL/prompt.json) is designed to analyse Entity-Relationship diagrams and return the SQL code that would create the tables, columns, keys and foreign keys shown in the diagram. 
+
+Entity-Relationship diagrams are used as designs for the data structures used by database management systems to be able to store and query data for a particular business domain. SQL is the lingua franca of relational database management systems. 
