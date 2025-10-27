@@ -32,7 +32,9 @@ The form can be used to define the new prompt, or edit an existing one:
 <img width="844" height="436" alt="image" src="https://github.com/user-attachments/assets/8fbb85e8-e993-46cd-aa81-d00095222643" />
 
 ### Defining the prompt 
-Defining the prompt requires you to fill out the form. 
+Defining the prompt requires you to fill out the form.
+The form will always reflect the details of the prompt that is currently selected in the sidebar.
+Right above the form, there's a toolbar for applying actions pertaining to the currently selected prompt.
 
 #### The name
 Fill out the name field. The name field is mandatory and cannot be empty.
@@ -76,7 +78,7 @@ This will re-populate the form with the values as they were the last time you sa
 Beware that after saving your changes, you cannot undo them anymore!
 
 ### Cloning a prompt
-Sometimes, it can be useful to createa new pomrpt based on an existing prompt. 
+Sometimes, it can be useful to create a new prompt based on an existing one. 
 Click Clone to create an exact copy of an existing prompt. 
 After clicking Clone, the new Prompt is automatically selected so you can edit it.
 
@@ -91,7 +93,24 @@ There is no undo action available.
 To jumpstart your custom prompt collection, you can also browse the online prompt library. This is 
 collection of prompts that are maintained and distributed from the Image-to-Text Contextmenu github project. 
 
-Physically, the prompt library is located in the [prompts subdirectory](https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts) of repository root. But most users will find it easier to browse then from the Prompt Library tab in the extension's Options page.
+Physically, the prompt library is located in the [prompts subdirectory](https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts) of repository root. But most users will find it easier to browse then from the Prompt Library tab in the extension's Options page:
+
+<img width="844" height="436" alt="image" src="https://github.com/user-attachments/assets/ac857b0c-ff30-4853-9b60-8d215c9abaf7" />
+
+### Browsing the Prompt Library
+Activate the Prompt Library tab in the sidebar. All available prompts appear in the sidebar.
+
+You can use the Search field in the sidebar to locate specific prompts. 
+Search works by matching the search term to the name of the prompts, in a case-insensitive manner.
+Just type your search term, and the sidebar will be automatically updated.
+
+To review a particular prompt from the prompt library, simply select it.
+Its details will be loaded into the form so you can review it. 
+
+<img width="844" height="436" alt="image" src="https://github.com/user-attachments/assets/5adffe7f-b0dc-4bcf-9498-69497aa4afe4" />
+
+Once you found a prompt that you like, you can click the Add to my Prompts button to copy it to your personal collection.
+From that point on, it becomes an ordinary Custom prompt, which you can edit, save, etc. 
 
 ### Contributing to the Online Prompt Library
 If you developed a custom prompt and you'd like to share it, then feel free to [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) to this repository.
