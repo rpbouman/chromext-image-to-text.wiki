@@ -24,7 +24,10 @@ Activate the Custom Prompts tab in the sidebar of the options page.
 In the toolbar at the top of the page, there's an Add New button. Click it.
 
 After clicking the Add New Button, the new prompt appears in the sidebar.
-In addition, a form appears to the right of the sidebar where you can define the new prompt:
+The newly created prompt is automatically selected.
+
+Whenever a prompt is selected in the sidebar, a form appears to the right side of the sidebar, 
+The form can be used to define the new prompt, or edit an existing one:
 
 <img width="844" height="436" alt="image" src="https://github.com/user-attachments/assets/8fbb85e8-e993-46cd-aa81-d00095222643" />
 
