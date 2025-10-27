@@ -2,7 +2,8 @@ The Image-to-Text Contexmenu extension relies on experimental features of Google
 As a result, sometimes runtime errors occur. 
 Although we're doing our best to catch and mitigate these, it is not always possible to avoid them
 
-We list some well-known issues here just to explain their cause and if possible, suggest some troubleshooting tips
+We list some well-known issues here just to explain their cause and if possible, suggest some troubleshooting tips.
+If you want to report another issue, or if you have a feature request, please [file a new Issue](https://github.com/rpbouman/chromext-image-to-text/issues/new/choose) against this repository.
 
 ## InvalidStateError: The session cannot be cloned 
 
