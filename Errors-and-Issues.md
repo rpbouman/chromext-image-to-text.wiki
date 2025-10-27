@@ -12,7 +12,8 @@ This happens when the Model crash Count exceeds the maximum.
 To remedy it, navigate to the Model Status tab of the [chrome://on-device-internals/](chrome://on-device-internals/) page. 
 
 <img width="744" height="541" alt="image" src="https://github.com/user-attachments/assets/bb54208b-973a-4567-a23e-3d47edc5031c" />
- 
+
+From here, click Reset. Restart the browser and try again. 
 
 ## Unexpected Error: Model crashed.
 <img width="251" height="129" alt="image" src="https://github.com/user-attachments/assets/c73af9a0-fe87-48e9-a50a-92d29c7b9668" />
