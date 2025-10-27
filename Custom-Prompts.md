@@ -2,7 +2,7 @@ An exciting feature of the Image-to-Text Contextmenu extension is that you can c
 
 <img width="427" height="488" alt="image" src="https://github.com/user-attachments/assets/705a1ff4-7ae9-42ca-9ba7-67eaa86764fa" />
 
-To use the custom prompt, simply click on its context menu item.
+To use a custom prompt, simply click on its context menu item.
 ### Examples
 Just by way of example, here are a few things you may do with custom prompts:
 - analyse diagrams and return their contents in a structured or semi-structured format like [Mermaid](https://mermaid.js.org/)
