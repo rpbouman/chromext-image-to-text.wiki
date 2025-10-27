@@ -59,7 +59,7 @@ When using the Generate JSON Schema functionality, the prompt text will be used 
 You can always manually tweak the JSON Schema, as well as the prompt text afterwards.
 
 ### Saving your prompt
-Be sure to click the Save button after editing your prompt. 
+Be sure to click the Save button after making changes in the form. 
 This ensures your edits are persisted.
 
 ### Editing existing prompts
