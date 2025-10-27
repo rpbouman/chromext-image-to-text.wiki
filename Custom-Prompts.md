@@ -1,5 +1,9 @@
-An exciting feature of the Image-to-Text Contextmenu extension is that you can create and maintain Custom Prompts to define specific image analysis tasks.
+An exciting feature of the Image-to-Text Contextmenu extension is that you can create and maintain Custom Prompts to define specific image analysis tasks. Once defined, they show up as items in a submenu of the Image-to-Text Contextmenu item:
 
+<img width="427" height="488" alt="image" src="https://github.com/user-attachments/assets/46a5710e-8bbc-4a7d-b487-7ad1c440f4a3" />
+
+To use the custom prompt, simply click on its context menu item.
+### Examples
 Just by way of example, here are a few things you may do with custom prompts:
 - analyse diagrams and return their contents in a structured or semi-structured format like [Mermaid](https://mermaid.js.org/)
 - suggest keywords or hashtags to characterize the image
