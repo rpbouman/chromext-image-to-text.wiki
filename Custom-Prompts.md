@@ -55,6 +55,35 @@ You can use the Generate JSON Schema button to draft a JSON schema.
 When using the Generate JSON Schema functionality, the prompt text will be used as instructions for generating the JSON Schema.
 You can always manually tweak the JSON Schema, as well as the prompt text afterwards.
 
+### Saving your prompt
+Be sure to click the Save button after editing your prompt. 
+This ensures your edits are persisted.
+
+### Editing existing prompts
+To modify an existing prompt, simply find it in the Sidebar, and then click to select it.
+Selected prompts are highlighted in the Sidebar, and their details are automatically loaded into the form.
+
+Editing is just a matter of modifying the form's fields.
+
+To store your edits, click Save button.
+
+### Undoing your changes
+When you make some edits but want to go back to the previously stored state, click the Restore button.
+This will re-populate the form with the values as they were the last time you saved the prompt.
+Beware that after saving your changes, you cannot undo them anymore!
+
+### Cloning a prompt
+Sometimes, it can be useful to createa new pomrpt based on an existing prompt. 
+Click Clone to create an exact copy of an existing prompt. 
+After clicking Clone, the new Prompt is automatically selected so you can edit it.
+
+### Deleting a prompt
+Find the prompt in the sidebar, and select it. 
+Then click the Delete button.
+
+Beware that clicking the Delete button permanently removes the prompt. 
+There is no undo action available.
+
 ## Online Prompt Library
 To jumpstart your custom prompt collection, you can also browse the online prompt library. This is 
 collection of prompts that are maintained and distributed from the Image-to-Text Contextmenu github project. 
