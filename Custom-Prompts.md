@@ -116,3 +116,6 @@ From that point on, it becomes an ordinary Custom prompt, which you can edit, sa
 If you developed a custom prompt and you'd like to share it, then feel free to [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) to this repository.
 
 Your prompt should be a file called prompt.js which should be in its own subdirectory below [prompts](https://github.com/rpbouman/chromext-image-to-text/tree/dev/prompts). For reference, checkout the [Extract only Text](https://github.com/rpbouman/chromext-image-to-text/blob/dev/prompts/Extract%20only%20Text/prompt.json) prompt.
+
+In addition, you should also write a wiki page called ```Prompt: <your-prompt-name>```.
+Refer to the wiki page for the [Extract-only-Text prompt](https://github.com/rpbouman/chromext-image-to-text/wiki/Prompt:-Extract-only-Text).
