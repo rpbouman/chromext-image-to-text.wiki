@@ -1,6 +1,6 @@
 An exciting feature of the Image-to-Text Contextmenu extension is that you can create and maintain Custom Prompts to define specific image analysis tasks. Once defined, they show up as items in a submenu of the Image-to-Text Contextmenu item:
 
-<img width="427" height="488" alt="image" src="https://github.com/user-attachments/assets/46a5710e-8bbc-4a7d-b487-7ad1c440f4a3" />
+<img width="427" height="488" alt="image" src="https://github.com/user-attachments/assets/705a1ff4-7ae9-42ca-9ba7-67eaa86764fa" />
 
 To use the custom prompt, simply click on its context menu item.
 ### Examples
